@@ -1,0 +1,23 @@
+/* Additions to site/styles.css for the blank sheet. */
+.q { padding: 6px 0; border-top: 1px solid var(--line); }
+.q:first-child, .sub + .q { border-top: 0; }
+.q-head { display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: center; }
+.q-name { flex: 1 1 200px; display: flex; gap: 10px; align-items: center; min-height: 36px; cursor: pointer; overflow-wrap: anywhere; min-width: 0; }
+.q-name input { width: 18px; height: 18px; flex: none; margin: 0; accent-color: var(--accent); }
+.q-links { display: flex; gap: 14px; align-items: center; font-size: 13px; margin-left: 28px; }
+.q-links a, .q-links button { padding: 6px 0; }
+.q-parts { margin: 0 0 4px 28px; font-size: 13px; display: grid; gap: 2px; }
+.q-parts div { display: flex; flex-wrap: wrap; gap: 0 12px; }
+.q-parts a { padding: 3px 0; }
+.q-more { margin: 0 0 6px 28px; font-size: 13px; }
+.q .typed { font-size: 16px; } /* 16px stops iPhones zooming in on focus */
+.save-warning { margin-top: 12px; color: var(--hard); }
+.old-note { white-space: pre-wrap; overflow-wrap: anywhere; }
+.check-row .primary { flex: none; white-space: nowrap; }
+.list-bar { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin: 6px 0 8px; }
+.pick-list { max-width: 100%; min-width: 0; font: 16px var(--font-ui); color: var(--fg); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; text-overflow: ellipsis; }
+.typed.paste { min-height: 180px; font: 16px/1.5 var(--font-mono); }
+.preview { padding: 4px 12px; margin: 10px 0; }
+.preview summary, main > details > summary, #app details.small > summary { cursor: pointer; padding: 5px 0; }
+#app ul { margin: 2px 0 8px; padding-left: 20px; }
+main .save-warning { margin: 6px 0; }
